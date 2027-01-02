@@ -25,9 +25,9 @@ I GMed or played the following RPG sessions:
 - Shadowdark: 1
 - Pirate Borg: 4
 - TMNT: 6
-- Swords & Wizardry: 3
+- Swords & Wizardry: 4
 
-That's a total of 97 sessions for 1.86 games per week—a bit less than last year but still solid.
+That's a total of 98 sessions for 1.88 games per week—a bit less than last year but still solid.
 
 Books I read:
 
